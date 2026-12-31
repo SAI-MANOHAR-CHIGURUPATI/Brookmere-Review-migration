@@ -1,6 +1,23 @@
 # Brookmere review migration
 
-Carries engineer reviews from one version of an extraction pipeline to the next. Fixed rules decide the clear cases. `gpt-oss-120b` judges reworded claims and predicate renames that the rules cannot read, and it can only approve a carry that also passes the safety rules.
+Brookmere Water is a fictional utility. An extraction pipeline reads its failure reports, work orders and field-crew chat, and pulls out structured claims such as "pump P-12 failed because the seal wore out". Engineers then confirm or reject each claim. Those confirmations and rejections are the reviews this tool keeps.
+
+Each claim id is a hash of the claim content and the pipeline version. When the team improves the pipeline, every claim gets a new id, so the old reviews no longer attach to anything. Re-reviewing everything takes the engineers days, so the team stopped upgrading the pipeline.
+
+This tool carries version 1 reviews onto matching version 2 claims. The same path runs again for version 3, using the reviews that already carried. The output is one JSONL row per target claim the tool acts on: a **carry**, with the engineer's decision, or a **queue** item for a person to check. A claim with no row stays unreviewed.
+
+The assessment pack in `data/v2/raw/` is synthetic. It has 161 source documents in two regions, Rheinland and Konkan. Failure reports and work orders are formal. Crew chat is short and informal, with typos and shorthand. Some documents were edited between the two pipeline runs. The pack also has an asset register, a list of asset renames, 328 version 1 claims with 271 engineer reviews, 371 version 2 claims, a changelog of what version 2 changed, and 40 hand-labelled examples of which version 1 claim corresponds to which version 2 claim.
+
+The tool is built around these needs:
+
+- Carry a review when the new claim still means the same thing. Attaching a confirmation to a changed claim puts an engineer's name on something they never agreed to.
+- Send uncertain matches to a short human queue, with the reason for each. Keep that queue as small as the safety checks allow.
+- Record why each review was carried and which evidence supports it. An engineer can undo a carry.
+- Keep Rheinland and Konkan apart. A review stays in its own region.
+- Give the same result on a rerun, apply nothing twice, and resume safely after an interruption.
+- Let other software call the tool automatically after each pipeline release.
+
+Fixed rules decide the clear cases. `gpt-oss-120b` judges reworded claims and predicate renames that the rules cannot read. A model-approved carry still has to pass the safety checks. The model never sees the engineer's decision. Scores from the saved runs are in `evaluation/RESULTS.md`.
 
 ## Setup
 

@@ -238,3 +238,13 @@ The work falls into these phases:
 - Session id: unavailable
 - Files: `traces/OFFLINE.md`, and the current repository contents committed as `brookmere-review-migration-full`
 - What was done: Prepared the current local files for a first commit on this repository and a push to the existing GitHub remote `SAI-MANOHAR-CHIGURUPATI/Brookmere-Review-migration`. `.env` and other ignored runtime files stay untracked. No session export was copied into `traces/`, and no manifest row was added.
+
+### 2026-12-31 19:31 — README project description
+
+- Declared at: 2026-12-31 19:33
+- Worked at: 2026-12-31 19:31 to 19:33
+- Author: coding agent (Composer in Grok Build)
+- Commit: none yet
+- Session id: unavailable
+- Files: `README.md`, `traces/OFFLINE.md`
+- What was done: Extended the README opening so it states the Brookmere problem, why reviews vanish after a pipeline upgrade, what the tool carries, what the assessment pack contains, and the needs the tool is built around. The later run instructions were left as they were. No session export was copied into `traces/`, and no manifest row was added.
