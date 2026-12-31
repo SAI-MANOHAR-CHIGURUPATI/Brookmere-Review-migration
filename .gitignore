@@ -1,26 +1,31 @@
 # Python
-.venv/
 __pycache__/
 *.py[cod]
 *$py.class
 .pytest_cache/
-.ruff_cache/
-.mypy_cache/
-.coverage
-htmlcov/
-dist/
-build/
-*.egg-info/
+.venv/
 
 # Secrets and local environment
 .env
 .env.*
 
+# Run state and derived output
+.cache/
+*.sqlite
+evaluation/results/batch_id.txt
+data/v2/processed/*
+!data/v2/processed/.gitkeep
+
+# Live-demo packs are handed over on the day; keep only the empty folders
+data/live/v2/raw/*
+!data/live/v2/raw/.gitkeep
+data/live/v2/processed/*
+!data/live/v2/processed/.gitkeep
+data/live/v3/raw/*
+!data/live/v3/raw/.gitkeep
+data/live/v3/processed/*
+!data/live/v3/processed/.gitkeep
+evaluation/live/
+
 # OS
 .DS_Store
-
-# Original assessment files and derived data. Keep the directories, ignore contents.
-data/raw/*
-!data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep

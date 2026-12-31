@@ -1,0 +1,64 @@
+{
+  "hop": "1->2",
+  "model": null,
+  "provider": null,
+  "votes": 0,
+  "source_claims": 328,
+  "target_claims": 371,
+  "reviews_in": 271,
+  "carried": 223,
+  "queued": 45,
+  "dropped": 4,
+  "by_method": {
+    "carry_rules": 223,
+    "queue_rules": 45
+  },
+  "vocabulary": {
+    "mapping": {
+      "fixed_by": {
+        "new": "remediated_by",
+        "method": "changelog",
+        "support": 54,
+        "why": "stated in the changelog and consistent with the data"
+      },
+      "root_cause": {
+        "new": "caused_by",
+        "method": "changelog",
+        "support": 59,
+        "why": "stated in the changelog and consistent with the data"
+      }
+    },
+    "unmapped_old": [],
+    "unmapped_new": [],
+    "suggestions": {}
+  },
+  "invalid_inputs": 0,
+  "llm": {
+    "calls": 0,
+    "cached_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 0.0,
+    "model_seconds": 0.0
+  },
+  "seconds": 0.013,
+  "metrics": {
+    "correct_carry": 21,
+    "wrong_carry": 0,
+    "lost": 1,
+    "queued_as_expected": 6,
+    "missed_queue": 0,
+    "correct_no_action": 12,
+    "unneeded_queue": 0,
+    "examples": 40,
+    "carry_precision": 1.0,
+    "carry_recall": 0.9545,
+    "carried": 223,
+    "queue_size": 45,
+    "dropped": 4,
+    "seconds_per_1000": 0.04,
+    "model_calls_per_1000": 0.0,
+    "tokens_per_1000": 0,
+    "usd_per_1000": 0.0
+  }
+}

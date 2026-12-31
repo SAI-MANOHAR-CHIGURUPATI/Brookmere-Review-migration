@@ -1,0 +1,66 @@
+{
+  "hop": "1->2",
+  "model": "openai/gpt-oss-120b",
+  "provider": "groq",
+  "votes": 3,
+  "source_claims": 328,
+  "target_claims": 371,
+  "reviews_in": 271,
+  "carried": 238,
+  "queued": 30,
+  "dropped": 4,
+  "by_method": {
+    "carry_llm": 15,
+    "carry_rules": 223,
+    "queue_llm": 2,
+    "queue_rules": 28
+  },
+  "vocabulary": {
+    "mapping": {
+      "fixed_by": {
+        "new": "remediated_by",
+        "method": "changelog",
+        "support": 54,
+        "why": "stated in the changelog and consistent with the data"
+      },
+      "root_cause": {
+        "new": "caused_by",
+        "method": "changelog",
+        "support": 59,
+        "why": "stated in the changelog and consistent with the data"
+      }
+    },
+    "unmapped_old": [],
+    "unmapped_new": [],
+    "suggestions": {}
+  },
+  "invalid_inputs": 0,
+  "llm": {
+    "calls": 51,
+    "cached_calls": 0,
+    "input_tokens": 26100,
+    "output_tokens": 3158,
+    "cost_usd": 0.010855179999999999,
+    "model_seconds": 1343.2704514569486
+  },
+  "seconds": 355.291,
+  "metrics": {
+    "correct_carry": 22,
+    "wrong_carry": 0,
+    "lost": 0,
+    "queued_as_expected": 6,
+    "missed_queue": 0,
+    "correct_no_action": 12,
+    "unneeded_queue": 0,
+    "examples": 40,
+    "carry_precision": 1.0,
+    "carry_recall": 1.0,
+    "carried": 238,
+    "queue_size": 30,
+    "dropped": 4,
+    "seconds_per_1000": 957.66,
+    "model_calls_per_1000": 137.5,
+    "tokens_per_1000": 78863,
+    "usd_per_1000": 0.0293
+  }
+}

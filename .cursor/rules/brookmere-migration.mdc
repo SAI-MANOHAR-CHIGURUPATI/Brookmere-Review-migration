@@ -5,14 +5,12 @@ alwaysApply: true
 
 # Brookmere review migration
 
-Follow `AGENTS.md` on every change.
-
 - An incorrect review transfer is worse than a lost review. Send uncertain matches to a human review queue.
 - Never transfer a review across regions.
 - Every automatic transfer needs an explanation and supporting evidence.
 - Keep migration deterministic, idempotent, auditable, and restartable.
 - Preserve review provenance across versions, including V1 to V2 to V3.
-- Leave `data/raw/` unchanged. Never invent dataset findings or evaluation results.
+- Leave `data/v2/raw/` unchanged. Never invent dataset findings or evaluation results.
 - Prefer simple, explainable, testable code. Do not add an LLM or a paid service without a written justification and approval.
 - Wait for approval before implementing major functionality.
 - In each commit, include `Session: <id>` from the native trace, or `Session: unavailable` plus a `traces/OFFLINE.md` declaration. Never invent a session id.

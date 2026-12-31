@@ -1,0 +1,94 @@
+{
+  "model": null,
+  "provider": null,
+  "runs": 1,
+  "metrics": {
+    "correct_carry": {
+      "mean": 21.0,
+      "min": 21,
+      "max": 21
+    },
+    "wrong_carry": {
+      "mean": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "lost": {
+      "mean": 1.0,
+      "min": 1,
+      "max": 1
+    },
+    "queued_as_expected": {
+      "mean": 6.0,
+      "min": 6,
+      "max": 6
+    },
+    "missed_queue": {
+      "mean": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "correct_no_action": {
+      "mean": 12.0,
+      "min": 12,
+      "max": 12
+    },
+    "unneeded_queue": {
+      "mean": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "examples": {
+      "mean": 40.0,
+      "min": 40,
+      "max": 40
+    },
+    "carry_precision": {
+      "mean": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "carry_recall": {
+      "mean": 0.9545,
+      "min": 0.9545,
+      "max": 0.9545
+    },
+    "carried": {
+      "mean": 223.0,
+      "min": 223,
+      "max": 223
+    },
+    "queue_size": {
+      "mean": 45.0,
+      "min": 45,
+      "max": 45
+    },
+    "dropped": {
+      "mean": 4.0,
+      "min": 4,
+      "max": 4
+    },
+    "seconds_per_1000": {
+      "mean": 0.04,
+      "min": 0.04,
+      "max": 0.04
+    },
+    "model_calls_per_1000": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "tokens_per_1000": {
+      "mean": 0.0,
+      "min": 0,
+      "max": 0
+    },
+    "usd_per_1000": {
+      "mean": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    }
+  },
+  "unstable_targets": [],
+  "agreement": 1.0
+}
